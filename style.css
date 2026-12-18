@@ -1,0 +1,125 @@
+/* 1. Variables */
+:root {
+  --couleur-principale: #6f42c1;
+  --couleur-secondaire: #9b6dff;
+  --couleur-fond: #f7f5fc;
+  --rayon: 16px;
+}
+
+/* 2. Général */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  padding-top: 3.25rem; /* espace pour la navbar fixe */
+}
+
+section[id] {
+  scroll-margin-top: 3.5rem;
+}
+
+/* 3. Navigation */
+.navbar {
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.brand-name {
+  font-weight: 700;
+  color: var(--couleur-principale);
+}
+
+/* 4. Hero et dégradé */
+.hero-gradient {
+  background: linear-gradient(135deg, var(--couleur-principale), var(--couleur-secondaire));
+}
+
+.profile-photo {
+  border: 6px solid rgba(255, 255, 255, 0.8);
+  object-fit: cover;
+  width: 256px;
+  height: 256px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* 5. Titres de section */
+.section-title {
+  position: relative;
+  margin-bottom: 2rem;
+  color: var(--couleur-principale);
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  margin-top: 0.5rem;
+  border-radius: 2px;
+  background: var(--couleur-secondaire);
+}
+
+/* 6. Cartes */
+.card,
+.box {
+  border-radius: var(--rayon);
+}
+
+.skill-card,
+.service-card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.skill-card:hover,
+.service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(111, 66, 193, 0.2);
+}
+
+.service-card .card-content {
+  flex-grow: 1;
+}
+
+.service-icon {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+/* 7. Expériences */
+.experience {
+  border-left: 6px solid var(--couleur-principale);
+}
+
+/* 8. Boutons et liens */
+.button.is-primary {
+  background-color: var(--couleur-principale);
+}
+
+.button.is-primary:hover {
+  background-color: var(--couleur-secondaire);
+}
+
+.tag.is-primary {
+  background-color: var(--couleur-principale);
+}
+
+.card-footer-item {
+  color: var(--couleur-principale);
+  font-weight: 600;
+}
+
+/* 9. Footer */
+.footer {
+  background-color: var(--couleur-fond);
+}
+
+/* 10. Responsive */
+@media (max-width: 768px) {
+  .profile-photo {
+    width: 180px;
+    height: 180px;
+  }
+}
